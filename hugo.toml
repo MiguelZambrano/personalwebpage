@@ -34,6 +34,11 @@ theme = 'PaperMod'
     url = "mailto:miguel.zambrano@epn.edu.ec"
 
   [[params.socialIcons]]
+    name = "other"
+    title = "Perfil universitario"
+    url = "https://math.epn.edu.ec/index.php/organizacion"
+
+  [[params.socialIcons]]
     name = "googlescholar"
     url = "https://scholar.google.com/citations?user=DWd3yo0AAAAJ&hl=es"
 
